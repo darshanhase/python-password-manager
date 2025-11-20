@@ -1,0 +1,10 @@
+# Usage examples
+# 1. Initialize vault:
+python password_manager.py
+# Choose option 1 and create master password.
+
+# 2. Add entry:
+# Choose option 3, then enter master password to unlock and add.
+
+# 3. List entries:
+# Choose option 2 and enter master password.
